@@ -1,0 +1,20 @@
+:root{--ink:#161a2e;--blue:#3d3bd6;--gold:#ffd23f;--bg:#f4f5fb;--bs-body-font-family:'Public Sans',system-ui,sans-serif;--bs-body-bg:var(--bg);--bs-body-color:var(--ink);--bs-primary:var(--blue);--bs-primary-rgb:61,59,214}
+h1,h2,h3,h4,.brand{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-.02em}
+.btn-primary{--bs-btn-bg:var(--blue);--bs-btn-border-color:var(--blue);--bs-btn-hover-bg:#2f2db3;--bs-btn-hover-border-color:#2f2db3}
+.btn-outline-primary{--bs-btn-color:var(--blue);--bs-btn-border-color:var(--blue);--bs-btn-hover-bg:var(--blue)}
+a{color:var(--blue)}
+.nav-top{background:var(--ink)}.nav-top .nav-link,.nav-top .navbar-brand{color:#e8e9f5}.nav-top .nav-link:hover{color:var(--gold)}
+.brand{font-size:1.5rem;color:#fff!important}.brand b{color:var(--gold)}
+.banner{width:100%;height:170px;object-fit:cover;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.85);font:800 4rem 'Bricolage Grotesque'}
+.banner.big{height:300px;border-radius:.75rem}
+.ticket{background:#fff;border-radius:.75rem;overflow:hidden;height:100%;display:flex;flex-direction:column;box-shadow:0 1px 3px rgba(22,26,46,.12)}
+.ticket .stub{border-top:2px dashed #cfd2e6;position:relative;padding:.75rem 1rem;display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+.ticket .stub:before,.ticket .stub:after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:var(--bg)}
+.ticket .stub:before{left:-10px}.ticket .stub:after{right:-10px}
+.seats{background:var(--gold);color:var(--ink);font-weight:600;border-radius:2rem;padding:.15rem .7rem;font-size:.85rem}
+.seats.out{background:#e4e5ee;color:#555}
+.panel{background:#fff;border-radius:.75rem;padding:1.25rem;box-shadow:0 1px 3px rgba(22,26,46,.12)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.cal div{background:#fff;min-height:84px;padding:4px;border-radius:6px;font-size:.8rem}
+.cal .h{min-height:0;background:none;font-weight:600;text-align:center}.cal .empty{background:none}
+.cal a{display:block;background:var(--blue);color:#fff;border-radius:4px;padding:1px 4px;margin-top:2px;text-decoration:none;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+@media(max-width:600px){.cal div{min-height:56px;font-size:.7rem}.banner.big{height:180px}}
